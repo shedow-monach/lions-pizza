@@ -1,1 +1,1 @@
-# lions-pizza
+A simple HTML/JS/CSS starter template
