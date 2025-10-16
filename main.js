@@ -54,37 +54,43 @@ const menuItems = [
         name: 'Margherita',
         price: 'R234',
         description: 'Classic tomato sauce, mozzarella, and fresh basil.',
-        image: 'https://media.istockphoto.com/id/1280329631/photo/margherita-pizza-at-home.jpg?s=612x612&w=0&k=20&c=ws-a__g62d_1i_s-S6_i5s4-s4_rs03Uv_iNA4-BDo='
+        image: '/Margherita.png'
     },
     {
         name: 'Pepperoni',
         price: 'R270',
         description: 'Spicy pepperoni slices with a zesty tomato sauce.',
-        image: 'https://media.istockphoto.com/id/1349383878/photo/a-lot-of-pizza.jpg?s=612x612&w=0&k=20&c=3f_n_2-X-jO-5K_3_b-V-5g-u_6hnqK5g_L8g70r-ME='
+        image: 'Pepperoni.png'
     },
     {
         name: 'Veggie Supreme',
         price: 'R252',
         description: 'A delicious mix of bell peppers, onions, olives, and mushrooms.',
-        image: 'https://media.istockphoto.com/id/1083487948/photo/vegetarian-pizza-with-zucchini-tomato-peppers-and-olives.jpg?s=612x612&w=0&k=20&c=k3h2c_aA2yJ-ft-p_2tVIuT01-iFNh24CRh2aG1g2-c='
+        image: 'Veggie Supreme.png'
     },
     {
         name: 'Hawaiian',
         price: 'R288',
         description: 'A tropical delight with ham, pineapple, and a sweet and sour sauce.',
-        image: 'https://media.istockphoto.com/id/503580374/photo/pizza-hawaiian.jpg?s=612x612&w=0&k=20&c=g-s1f-3G-m_u_d_h_a-z-i-t_g_e-y_a_j_o-w_k_a-s-I='
+        image: 'Hawaiian.png'
     },
     {
         name: 'BBQ Chicken',
         price: 'R306',
         description: 'Grilled chicken, red onions, and cilantro with a tangy BBQ sauce.',
-        image: 'https://media.istockphoto.com/id/498282372/photo/bbq-chicken-pizza.jpg?s=612x612&w=0&k=20&c=qT-_D-1g-P-k_T-y_I-o-y_T-o-w_k_a-s-I-q-w_k_a-s-I='
+        image: 'BBQ Chicken.png'
     },
     {
         name: 'Meat Lover\'s',
         price: 'R324',
         description: 'A carnivore\'s dream with pepperoni, sausage, ham, and bacon.',
-        image: 'https://media.istockphoto.com/id/1296799958/photo/meat-lovers-pizza.jpg?s=612x612&w=0&k=20&c=p-q_q_j_c-d_d_q-w_k_a-s-I-q-w_k_a-s-I-q-w_k_a-s-I='
+        image: 'Meat Lover.png'
+    },
+    {
+        name: 'Cheese',
+        price: 'R260',
+        description: 'A cheese lover\'s dream with a blend of four delicious cheeses.',
+        image: 'cheese.png'
     }
 ];
 
